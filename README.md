@@ -30,10 +30,10 @@ Production-ready deployment setup for a Python Flask web application running on 
 
 - `app/` — Flask application (`app.py`) with `/` and `/health` routes, plus `requirements.txt`.
 - `config/` — External app config (`app.conf`), `.env.example`, `webapp.service`, Nginx configs, and OpenSSH hardening drop-in.
-- `scripts/` — `setup.sh` (full Fedora VM provisioning) and `health_check.sh` (resource and endpoint monitor).
+- `scripts/` — `setup.sh` (full Fedora system provisioning) and `health_check.sh` (resource and endpoint monitor).
 - `docs/` — Troubleshooting log (`troubleshooting.md`) and Git merge conflict walkthrough (`merge-conflict.md`).
 
-## Quick Setup (Fresh Fedora VM)
+## Quick Setup (Fresh Fedora System)
 
 1. Clone the repository:
    ```bash
