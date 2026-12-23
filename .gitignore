@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets & local runtime files
+config/.env
+*.log
+
+# OS / Editor files
+.DS_Store
+.vscode/
+*.swp
