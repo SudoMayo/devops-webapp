@@ -85,6 +85,9 @@ done
 for svc in ssh http https; do
     firewall-cmd --permanent --add-service="$svc" >/dev/null
 done
+for port in $(firewall-cmd --permanent --list-ports || true); do
+    firewall-cmd --permanent --remove-port="$port" >/dev/null || true
+done
 firewall-cmd --reload >/dev/null
 
 echo "==> 10. Scheduling automated health check every 5 minutes..."
