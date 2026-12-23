@@ -8,11 +8,11 @@ User=webapp
 Group=webapp
 WorkingDirectory=/opt/webapp/app
 EnvironmentFile=/opt/webapp/config/.env
-ExecStart=/opt/webapp/venv/bin/gunicorn --workers 2 --bind ${APP_HOST}:${APP_PORT} app:app
+ExecStart=/opt/webapp/venv/bin/python3 -m gunicorn --workers 2 --bind ${APP_HOST}:${APP_PORT} --access-logfile /opt/webapp/logs/app.log --error-logfile /opt/webapp/logs/error.log app:app
 Restart=on-failure
 RestartSec=5
-StandardOutput=append:/opt/webapp/logs/app.log
-StandardError=append:/opt/webapp/logs/error.log
+StandardOutput=journal
+StandardError=journal
 
 [Install]
 WantedBy=multi-user.target
