@@ -37,7 +37,7 @@ Production-ready deployment setup for a Python Flask web application running on 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/SudoMayo/devops-webapp.git](https://github.com/SudoMayo/devops-webapp.git)
+   git clone https://github.com/SudoMayo/devops-webapp.git
    cd devops-webapp
    ```
 2. Run the automated provisioning script:
